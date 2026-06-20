@@ -1,0 +1,33 @@
+P:\alexs\ת128\TAV_128INSERTDB\bin\Debug\TAV_128INSERTDB.exe.config
+P:\alexs\ת128\TAV_128INSERTDB\bin\Debug\TAV_128INSERTDB.exe
+P:\alexs\ת128\TAV_128INSERTDB\bin\Debug\TAV_128INSERTDB.pdb
+P:\alexs\ת128\TAV_128INSERTDB\bin\Debug\TAV_128INSERTDB.xml
+P:\alexs\ת128\TAV_128INSERTDB\obj\Debug\TAV_128INSERTDB.vbproj.AssemblyReference.cache
+P:\alexs\ת128\TAV_128INSERTDB\obj\Debug\TAV_128INSERTDB.Resources.resources
+P:\alexs\ת128\TAV_128INSERTDB\obj\Debug\TAV_128INSERTDB.vbproj.GenerateResource.cache
+P:\alexs\ת128\TAV_128INSERTDB\obj\Debug\TAV_128INSERTDB.vbproj.CoreCompileInputs.cache
+P:\alexs\ת128\TAV_128INSERTDB\obj\Debug\TAV_128INSERTDB.exe
+P:\alexs\ת128\TAV_128INSERTDB\obj\Debug\TAV_128INSERTDB.xml
+P:\alexs\ת128\TAV_128INSERTDB\obj\Debug\TAV_128INSERTDB.pdb
+P:\alexs\קליטות חדשות\ת128\TAV_128INSERTDB\bin\Debug\TAV_128INSERTDB.exe.config
+P:\alexs\קליטות חדשות\ת128\TAV_128INSERTDB\bin\Debug\TAV_128INSERTDB.exe
+P:\alexs\קליטות חדשות\ת128\TAV_128INSERTDB\bin\Debug\TAV_128INSERTDB.pdb
+P:\alexs\קליטות חדשות\ת128\TAV_128INSERTDB\bin\Debug\TAV_128INSERTDB.xml
+P:\alexs\קליטות חדשות\ת128\TAV_128INSERTDB\obj\Debug\TAV_128INSERTDB.vbproj.AssemblyReference.cache
+P:\alexs\קליטות חדשות\ת128\TAV_128INSERTDB\obj\Debug\TAV_128INSERTDB.Resources.resources
+P:\alexs\קליטות חדשות\ת128\TAV_128INSERTDB\obj\Debug\TAV_128INSERTDB.vbproj.GenerateResource.cache
+P:\alexs\קליטות חדשות\ת128\TAV_128INSERTDB\obj\Debug\TAV_128INSERTDB.vbproj.CoreCompileInputs.cache
+P:\alexs\קליטות חדשות\ת128\TAV_128INSERTDB\obj\Debug\TAV_128INSERTDB.exe
+P:\alexs\קליטות חדשות\ת128\TAV_128INSERTDB\obj\Debug\TAV_128INSERTDB.xml
+P:\alexs\קליטות חדשות\ת128\TAV_128INSERTDB\obj\Debug\TAV_128INSERTDB.pdb
+P:\alexs\newKuf\ת128\TAV_128INSERTDB\bin\Debug\TAV_128INSERTDB.exe.config
+P:\alexs\newKuf\ת128\TAV_128INSERTDB\bin\Debug\TAV_128INSERTDB.exe
+P:\alexs\newKuf\ת128\TAV_128INSERTDB\bin\Debug\TAV_128INSERTDB.pdb
+P:\alexs\newKuf\ת128\TAV_128INSERTDB\bin\Debug\TAV_128INSERTDB.xml
+P:\alexs\newKuf\ת128\TAV_128INSERTDB\obj\Debug\TAV_128INSERTDB.vbproj.AssemblyReference.cache
+P:\alexs\newKuf\ת128\TAV_128INSERTDB\obj\Debug\TAV_128INSERTDB.Resources.resources
+P:\alexs\newKuf\ת128\TAV_128INSERTDB\obj\Debug\TAV_128INSERTDB.vbproj.GenerateResource.cache
+P:\alexs\newKuf\ת128\TAV_128INSERTDB\obj\Debug\TAV_128INSERTDB.vbproj.CoreCompileInputs.cache
+P:\alexs\newKuf\ת128\TAV_128INSERTDB\obj\Debug\TAV_128INSERTDB.exe
+P:\alexs\newKuf\ת128\TAV_128INSERTDB\obj\Debug\TAV_128INSERTDB.xml
+P:\alexs\newKuf\ת128\TAV_128INSERTDB\obj\Debug\TAV_128INSERTDB.pdb
